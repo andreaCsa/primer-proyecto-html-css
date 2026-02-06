@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="menu-btn" type="button" aria-label="Abrir menú">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+
+      <h1 class="header-title">PROYECTO1</h1>
+
+      <div class="header-spacer" aria-hidden="true"></div>
+    </div>
+  </header>
+
+
+  <section class="hero">
+    <img
+      src="imagenes/hero.jpg"
+      alt="Mercedes CLS en carretera"
+      class="hero-img"
+    >
+    <div class="hero-text">
+      <h2>Nuevo Mercedes CLS</h2>
+      <p>El poder de conducir</p>
+    </div>
+  </section>
+
+  <main>
+
+  
+    <section class="catalog">
+      <div class="container">
+        <h2 class="sr-only">Catálogo de vehículos</h2>
+
+        <div class="grid-cars">
+
+          <article class="car-card">
+            <h3 class="car-type">Mercedes</h3>
+            <p class="car-model">Clase G</p>
+            <img class="car-img" src="imagenes/coche1.jpg" alt="Mercedes Clase G">
+            <a class="btn btn--small" href="#">Más info</a>
+
+            <div class="colors">
+              <span class="dot dot--gray"></span>
+              <span class="dot dot--red"></span>
+              <span class="dot dot--blue"></span>
+              <span class="dot dot--black"></span>
+            </div>
+          </article>
+
+          <article class="car-card">
+            <h3 class="car-type">Mercedes</h3>
+            <p class="car-model">Deportividad</p>
+            <img class="car-img" src="imagenes/coche2.jpg" alt="Mercedes deportivo">
+            <a class="btn btn--small" href="#">Más info</a>
+
+            <div class="colors">
+              <span class="dot dot--black"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--red"></span>
+            </div>
+          </article>
+
+          <article class="car-card">
+            <h3 class="car-type">Mercedes</h3>
+            <p class="car-model">Elegancia</p>
+            <img class="car-img" src="imagenes/coche3.jpg" alt="Mercedes elegante">
+            <a class="btn btn--small" href="#">Más info</a>
+          </article>
+
+          <article class="car-card">
+            <h3 class="car-type">Mercedes</h3>
+            <p class="car-model">Potencia</p>
+            <img class="car-img" src="imagenes/coche4.jpg" alt="Mercedes potente">
+            <a class="btn btn--small" href="#">Más info</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+ 
+    <section class="feature">
+      <div class="container">
+        <div class="feature-content">
+          <img
+            src="imagenes/coche5.jpg"
+            alt="Detalle del diseño del Mercedes CLS"
+            class="feature-img"
+          >
+
+          <div class="feature-text">
+            <h2>Diseño que inspira</h2>
+            <p>
+              Cada detalle del Mercedes CLS está pensado para ofrecer
+              una experiencia de conducción única, elegante y potente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="join">
+      <div class="container join-inner">
+        <h2 class="join-title">Unete a que esperas</h2>
+
+        <form class="join-form" action="#" method="post">
+          <label class="sr-only" for="email">Email</label>
+          <input
+            class="join-input"
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Tu email"
+            required
+          >
+          <button class="join-btn" type="submit">Enviar</button>
+        </form>
+
+        <div class="join-social">
+          <a class="social" href="#">IG</a>
+          <a class="social" href="#">X</a>
+          <a class="social" href="#">YT</a>
+          <a class="social" href="#">IN</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div>
+        <h3 class="footer-title">Explorar</h3>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="#">Modelos</a></li>
+          <li><a class="footer-link" href="#">Catálogo</a></li>
+          <li><a class="footer-link" href="#">Concesionarios</a></li>
+          <li><a class="footer-link" href="#">Ofertas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Ayuda</h3>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="#">Contacto</a></li>
+          <li><a class="footer-link" href="#">Soporte</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Legal</h3>
+        <ul class="footer-list">
+          <li><a class="footer-link" href="#">Privacidad</a></li>
+          <li><a class="footer-link" href="#">Cookies</a></li>
+          <li><a class="footer-link" href="#">Términos</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">© 2026 Proyecto 1 — Andrea</p>
+    </div>
+  </footer>
+
+</body>
+</html>
